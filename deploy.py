@@ -3,6 +3,8 @@ import tarfile
 import os
 import sys
 
+import utils.transport
+import utils.session
 # Parameters
 HOST = '187.77.129.112'
 USER = 'root'

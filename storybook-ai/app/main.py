@@ -95,6 +95,8 @@ from fastapi import File, UploadFile
 
 from pydantic import BaseModel
 
+import utils.transport
+import utils.session
 class ScenesUpdateRequest(BaseModel):
     book_title: str
     pages: list
